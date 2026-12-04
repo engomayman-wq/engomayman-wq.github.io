@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Engy Mohamed Ayman — Video Editor & Motion Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Inter+Tight:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#EEE8F7;--ink:#1D1A2C;--surface:#29253D;--cobalt:#B9A2FF;--coral:#7D6AD6;--muted:#A79FBF;--line:#3A3552}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink);color:var(--paper);font-family:'Inter Tight',system-ui,sans-serif;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:26px 0;font-size:15px}
+nav .mark{font-family:'Outfit',sans-serif;font-weight:900;font-size:20px;letter-spacing:-.02em}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{text-decoration:none;opacity:.75}
+nav a:hover{opacity:1;color:var(--cobalt)}
+.hero{padding:70px 0 40px}
+.kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt);font-weight:600}
+h1{font-family:'Outfit',sans-serif;font-weight:700;font-size:clamp(56px,11vw,160px);line-height:.9;letter-spacing:-.04em;margin:18px 0 26px}
+h1 em{font-style:normal;font-weight:300;color:var(--cobalt)}
+.lead{max-width:560px;font-size:19px;color:var(--muted)}
+.reel{margin:48px 0 0;position:relative;aspect-ratio:16/9;background:var(--surface);border-radius:18px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.reel .play{width:84px;height:84px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-size:26px;color:var(--ink)}
+.reel span{position:absolute;bottom:18px;left:22px;color:var(--paper);font-size:14px;opacity:.7}
+h2{font-family:'Outfit',sans-serif;font-weight:600;font-size:40px;letter-spacing:-.02em;margin:0 0 22px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{border:1px solid var(--line);color:var(--paper);background:none;padding:8px 16px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+.filters button.on{background:var(--cobalt);color:var(--ink);border-color:var(--cobalt)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{display:block;text-decoration:none;color:inherit;background:var(--surface);border-radius:14px;overflow:hidden;border:1px solid var(--line);cursor:pointer;transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}
+.card:hover{transform:translateY(-6px)}
+.thumb{aspect-ratio:4/3;background:linear-gradient(135deg,var(--coral),#2A1F5C);position:relative}
+.thumb.alt{background:linear-gradient(135deg,var(--cobalt),#5B47B8)}
+.thumb.alt2{background:linear-gradient(135deg,#3A3552,#1D1A2C)}
+.thumb .tag{position:absolute;top:12px;left:12px;background:var(--paper);color:var(--ink);font-size:12px;padding:4px 10px;border-radius:999px}
+.meta{padding:16px 18px 20px}
+.meta h3{font-size:17px;font-weight:600}
+.meta p{font-size:14px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.about p{font-size:18px;margin-bottom:16px}
+.tl{list-style:none}
+.tl li{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.tl b{display:block;font-weight:600}
+.tl small{color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:10px}
+.tools span{border:1px solid var(--line);padding:8px 14px;border-radius:10px;background:var(--surface);font-size:15px}
+footer{background:var(--surface);color:var(--paper);padding:70px 0 40px}
+footer h2{color:var(--paper)}
+footer .links{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px;font-size:18px}
+footer .links a{color:var(--paper);text-decoration:none;border-bottom:1px solid var(--cobalt)}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}nav ul{display:none}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.tl li{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div class="mark">Engy.</div>
+    <ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
+  </nav>
+
+  <header class="hero">
+    <div class="kicker">Cairo, Egypt — Available for projects</div>
+    <h1>Engy <em>Ayman</em></h1>
+    <p class="lead">Video editor, motion graphic artist and AI video creator. Social content, commercials and broadcast-ready motion, built with After Effects and Premiere Pro.</p>
+    <div class="reel"><div class="play">▶</div><span>Showreel — placeholder</span></div>
+  </header>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <div class="filters">
+      <button class="on" data-f="all">All</button><button data-f="motion">Motion graphics</button><button data-f="edit">Video editing</button><button data-f="ai">AI video</button>
+    </div>
+    <div class="grid" id="grid">
+      <a class="card" data-cat="motion" href="https://www.behance.net/gallery/255672855/TePeSaudi-Arabian-Oral-Care-Products-Motion-AI" target="_blank" rel="noopener"><div class="thumb"><img src="https://mir-s3-cdn-cf.behance.net/projects/404/c813fc255672855.Y3JvcCwxMjU0LDk4MCwwLDEzNg.png" alt="TePe — Saudi Arabian Oral Care" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span class="tag">Motion & AI</span></div><div class="meta"><h3>TePe — Saudi Arabian Oral Care</h3><p>Behance project</p></div></a>
+      <a class="card" data-cat="ai" href="https://www.behance.net/gallery/258837129/Dr-Sally-USA-Based-Clinic-AI-Powered-Dental-Videos" target="_blank" rel="noopener"><div class="thumb"><img src="https://mir-s3-cdn-cf.behance.net/projects/404/747349258837129.Y3JvcCwxMjAzLDk0MSwyMDUsMA.png" alt="Dr. Sally — AI-Powered Dental Videos" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span class="tag">AI video</span></div><div class="meta"><h3>Dr. Sally — AI-Powered Dental Videos</h3><p>Behance project</p></div></a>
+      <a class="card" data-cat="ai" href="https://www.behance.net/gallery/255587537/Genesis-School-An-AI-Powered-Visual-Journey" target="_blank" rel="noopener"><div class="thumb"><img src="https://mir-s3-cdn-cf.behance.net/projects/404/ea191e255587537.Y3JvcCwxMjAzLDk0MSwxOTYsMA.png" alt="Genesis School — AI Visual Journey" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span class="tag">AI video</span></div><div class="meta"><h3>Genesis School — AI Visual Journey</h3><p>Behance project</p></div></a>
+      <a class="card" data-cat="motion" href="https://www.behance.net/gallery/252946209/MedTrip-Motion-Design-Showcase" target="_blank" rel="noopener"><div class="thumb"><img src="https://mir-s3-cdn-cf.behance.net/projects/404/72207e252946209.Y3JvcCwxMzA5LDEwMjQsMTAzLDA.png" alt="MedTrip — Motion Design" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span class="tag">Motion graphics</span></div><div class="meta"><h3>MedTrip — Motion Design</h3><p>Behance project</p></div></a>
+      <a class="card" data-cat="edit" href="https://www.behance.net/gallery/251828643/Personal-Branding-Reels" target="_blank" rel="noopener"><div class="thumb"><img src="https://mir-s3-cdn-cf.behance.net/projects/404/f3a524251828643.Y3JvcCwxMzA5LDEwMjQsMTEzLDA.png" alt="Personal Branding Reels" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span class="tag">Video editing</span></div><div class="meta"><h3>Personal Branding Reels</h3><p>Behance project</p></div></a>
+      <a class="card" data-cat="ai" href="https://www.behance.net/gallery/251454827/AI-Video-Spinal-Canal-Decompression" target="_blank" rel="noopener"><div class="thumb"><img src="https://mir-s3-cdn-cf.behance.net/projects/404/229388251454827.Y3JvcCwxMDg2LDg0OSwwLDI5Mw.png" alt="AI Video — Spinal Canal Decompression" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span class="tag">AI video</span></div><div class="meta"><h3>AI Video — Spinal Canal Decompression</h3><p>Behance project</p></div></a>
+      <a class="card" data-cat="ai" href="https://www.behance.net/gallery/247322227/Who-Am-I-AI-Generated-Medical-Ramadan-Riddles" target="_blank" rel="noopener"><div class="thumb"><img src="https://mir-s3-cdn-cf.behance.net/projects/404/cfaef7247322227.Y3JvcCwxMDE4LDc5NywyMjksMA.jpg" alt="Who Am I? — AI Medical Ramadan Riddles" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span class="tag">AI video</span></div><div class="meta"><h3>Who Am I? — AI Medical Ramadan Riddles</h3><p>Behance project</p></div></a>
+      <a class="card" data-cat="ai" href="https://www.behance.net/gallery/247014045/AI-Animation-Brandatomy-Content-Creation-Workflow" target="_blank" rel="noopener"><div class="thumb"><img src="https://mir-s3-cdn-cf.behance.net/projects/404/4e51fa247014045.Y3JvcCw1OTEsNDYyLDgsMjE2.jpg" alt="AI Animation — Content Workflow" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span class="tag">AI video</span></div><div class="meta"><h3>AI Animation — Content Workflow</h3><p>Behance project</p></div></a>
+      <a class="card" data-cat="motion" href="https://www.behance.net/gallery/247005859/Whiteboard-Animation-for-Dr-Ahmed-El-Masry" target="_blank" rel="noopener"><div class="thumb"><img src="https://mir-s3-cdn-cf.behance.net/projects/404/92e214247005859.Y3JvcCwxMzExLDEwMjYsMjU5LDA.jpg" alt="Whiteboard Animation — Dr. Ahmed El Masry" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span class="tag">Motion graphics</span></div><div class="meta"><h3>Whiteboard Animation — Dr. Ahmed El Masry</h3><p>Behance project</p></div></a>
+      <a class="card" data-cat="motion" href="https://www.behance.net/gallery/243718979/logo-animation" target="_blank" rel="noopener"><div class="thumb"><img src="https://mir-s3-cdn-cf.behance.net/projects/404/83e719243718979.Y3JvcCw4ODIsNjkwLDI1NywxMjI.jpg" alt="Logo Animation" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span class="tag">Motion graphics</span></div><div class="meta"><h3>Logo Animation</h3><p>Behance project</p></div></a>
+      <a class="card" data-cat="edit" href="https://www.behance.net/gallery/239079585/DR-Tarek-zahra-From-Green-Screen-to-Final-Scene" target="_blank" rel="noopener"><div class="thumb"><img src="https://mir-s3-cdn-cf.behance.net/projects/404/27dc52239079585.6974064bc0d0b.png" alt="Green Screen to Final Scene — Dr. Tarek Zahra" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span class="tag">Video editing</span></div><div class="meta"><h3>Green Screen to Final Scene — Dr. Tarek Zahra</h3><p>Behance project</p></div></a>
+      <a class="card" data-cat="edit" href="https://www.behance.net/gallery/237214305/Mai-Kassab-x-Dr-Ahmed-El-Masry" target="_blank" rel="noopener"><div class="thumb"><img src="https://mir-s3-cdn-cf.behance.net/projects/404/3686db237214305.Y3JvcCw2MDgsNDc2LDY1OCwyODQ.jpg" alt="Mai Kassab x Dr. Ahmed El Masry" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span class="tag">Video editing</span></div><div class="meta"><h3>Mai Kassab x Dr. Ahmed El Masry</h3><p>Behance project</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap two">
+    <div class="about">
+      <h2>About</h2>
+      <p>Motion graphic artist and video editor with a Bachelor's in Photography, Cinema and TV from Helwan University, and intensive training in 2D animation and motion graphics at ITI.</p>
+      <p>Comfortable on set as a camera operator, and now building AI-generated video into everyday production.</p>
+    </div>
+    <div>
+      <h2>Toolkit</h2>
+      <div class="tools"><span>After Effects</span><span>Premiere Pro</span><span>Photoshop</span><span>Illustrator</span><span>Cinema 4D</span><span>Audition</span><span>Lightroom</span><span>InDesign</span><span>AI video generation</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ul class="tl">
+      <li><div><b>Video Editor</b><small>Brandatomy Marketing Agency</small></div><div>Nov 2023 — Present</div></li>
+      <li><div><b>Video Editor</b><small>Next Level</small></div><div>Nov 2024 — Jan 2025</div></li>
+      <li><div><b>Camera Operator (freelance)</b><small>Sada Elbalad channel</small></div><div>Dec 2022 — Sep 2024</div></li>
+      <li><div><b>Photographer & Videographer (freelance)</b><small>Special Olympics</small></div><div>Jul 2020 — Sep 2023</div></li>
+      <li><div><b>Photographer & Videographer (freelance)</b><small>Washwasha Magazine</small></div><div>Jul 2019 — Sep 2022</div></li>
+    </ul>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let's make something</h2>
+    <p>Open for editing, motion graphics and AI video projects.</p>
+    <div class="links">
+      <a href="mailto:engy70436@gmail.com">Email</a>
+      <a href="https://www.behance.net/engyayman">Behance</a>
+      <a href="https://www.linkedin.com/in/engyayman">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');const f=b.dataset.f;document.querySelectorAll('#grid .card').forEach(c=>{c.style.display=(f==='all'||c.dataset.cat===f)?'':'none'})}));
+</script>
+</body>
+</html>
