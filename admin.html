@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin — Engy Ayman</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1B1B1E;--surface:#232327;--raised:#2B2B30;--line:#3A3A41;--paper:#EEE8F7;--muted:#A4A1AC;--lilac:#B9A2FF;--coral:#FF8A7A}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--paper);font-family:"Alexandria",system-ui,sans-serif;font-size:16px;line-height:1.6}
+.wrap{max-width:880px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:30px;margin:0 0 4px;font-weight:700}
+.sub{color:var(--muted);margin:0 0 32px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:20px}
+.card h2{font-size:19px;margin:0 0 18px;display:flex;align-items:center;gap:10px}
+.card h2 .n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--lilac);color:var(--bg);font-size:14px;font-family:"Outfit",sans-serif}
+label{display:block;font-size:14px;color:var(--muted);margin:16px 0 6px}
+input,select,textarea{width:100%;background:var(--raised);border:1px solid var(--line);border-radius:12px;color:var(--paper);font:inherit;padding:11px 14px;outline:none;transition:border-color .2s}
+input:focus,textarea:focus{border-color:var(--lilac)}
+input[dir=ltr],textarea[dir=ltr]{text-align:left}
+textarea{min-height:96px;resize:vertical}
+.hint{font-size:13px;color:var(--muted);margin-top:6px}
+.req{color:var(--lilac)}
+.toggle{display:flex;gap:8px;flex-wrap:wrap}
+.toggle button{flex:1;min-width:130px}
+button,.btn{appearance:none;border:1px solid var(--line);background:var(--raised);color:var(--paper);font:inherit;font-weight:500;padding:12px 18px;border-radius:999px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .2s,color .2s,border-color .2s}
+button:hover,.btn:hover{border-color:var(--lilac)}
+button.on{background:var(--lilac);color:var(--bg);border-color:var(--lilac)}
+.primary{background:var(--lilac);color:var(--bg);border-color:var(--lilac);font-weight:700}
+.primary:disabled{opacity:.4;cursor:not-allowed}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.preview{display:grid;grid-template-columns:220px 1fr;gap:18px;align-items:start}
+.thumb{width:100%;aspect-ratio:4/3;border-radius:12px;background:var(--raised);object-fit:cover;display:block}
+.vids{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.vids span{font-size:12px;background:var(--raised);border:1px solid var(--line);border-radius:999px;padding:3px 10px;direction:ltr}
+pre{direction:ltr;text-align:left;background:#141416;border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;font-size:13px;margin:0;white-space:pre-wrap;word-break:break-all}
+.status{margin-top:14px;font-size:14px;min-height:22px}
+.status.ok{color:var(--lilac)}
+.status.err{color:var(--coral)}
+.list{display:flex;flex-direction:column;gap:8px;max-height:520px;overflow:auto;padding-left:4px}
+.item{display:flex;align-items:center;gap:12px;background:var(--raised);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+.item img{width:64px;height:46px;border-radius:8px;object-fit:cover;background:#141416;flex:none}
+.item .t{flex:1;min-width:0}
+.item .t b{display:block;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item .t small{color:var(--muted)}
+.item button{padding:6px 14px;font-size:13px}
+.item.del{opacity:.4;text-decoration:line-through}
+.steps{margin:0;padding-inline-start:20px;color:var(--muted)}
+.steps li{margin-bottom:6px}
+.steps b{color:var(--paper)}
+@media (max-width:640px){.preview{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>إضافة بروجكت لموقع Engy</h1>
+  <p class="sub">املي البيانات، وبعدين نزّلي ملف <span dir="ltr">index.html</span> الجديد وارفعيه على GitHub.</p>
+
+  <div class="card">
+    <h2><span class="n">1</span>بيانات البروجكت</h2>
+
+    <label for="behance">لينك البروجكت على بيهانس <span class="req">*</span></label>
+    <input id="behance" dir="ltr" placeholder="https://www.behance.net/gallery/123456789/...">
+
+    <label for="title">اسم البروجكت <span class="req">*</span></label>
+    <input id="title" dir="ltr" placeholder="Prime Scope — Healthcare Videos">
+
+    <label for="thumb">لينك صورة الكفر من بيهانس <span class="req">*</span></label>
+    <input id="thumb" dir="ltr" placeholder="https://mir-s3-cdn-cf.behance.net/projects/...">
+    <div class="hint">افتحي صفحة البروفايل على بيهانس، كليك يمين على كفر البروجكت ← Copy image address.</div>
+
+    <label for="yt">لينكات فيديوهات اليوتيوب</label>
+    <textarea id="yt" dir="ltr" placeholder="https://youtu.be/...&#10;https://youtube.com/shorts/..."></textarea>
+    <div class="hint">كل لينك في سطر. لو البروجكت صور بس (Art &amp; photography) سيبيها فاضية.</div>
+    <div class="vids" id="vids"></div>
+
+    <label>التصنيف</label>
+    <div class="toggle" id="cats"></div>
+
+    <label>شكل الفيديوهات</label>
+    <div class="toggle" id="orient">
+      <button type="button" data-v="0" class="on">أفقي 16:9</button>
+      <button type="button" data-v="1">ريلز عمودي 9:16</button>
+    </div>
+
+    <label for="year">السنة</label>
+    <input id="year" dir="ltr">
+  </div>
+
+  <div class="card">
+    <h2><span class="n">2</span>معاينة</h2>
+    <div class="preview">
+      <img class="thumb" id="pv-img" alt="">
+      <div><b id="pv-title" style="font-size:18px">—</b><div class="hint" id="pv-meta"></div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="n">3</span>البروجكتات الموجودة <small style="color:var(--muted);font-weight:400;font-size:14px">(لو عايزة تمسحي حاجة)</small></h2>
+    <div class="list" id="list"><div class="hint">بيحمّل…</div></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="n">4</span>نزّلي الملف وارفعيه</h2>
+    <div class="actions">
+      <button class="primary" id="dl" type="button">نزّلي index.html الجديد</button>
+      <a class="btn" href="https://github.com/engomayman-wq/engomayman-wq.github.io/upload/main" target="_blank" rel="noopener">افتحي صفحة الرفع على GitHub</a>
+    </div>
+    <div class="status" id="status"></div>
+    <ol class="steps" style="margin-top:18px">
+      <li>دوسي <b>نزّلي index.html الجديد</b>.</li>
+      <li>افتحي <b>صفحة الرفع على GitHub</b> واسحبي الملف اللي نزل جواها.</li>
+      <li>دوسي <b>Commit changes</b>، واستني دقيقة أو اتنين واعملي Refresh للموقع.</li>
+    </ol>
+    <details style="margin-top:14px"><summary style="cursor:pointer;color:var(--muted)">الكود اللي هيتضاف</summary><pre id="code"></pre></details>
+  </div>
+</div>
+
+<script>
+const REPO="engomayman-wq/engomayman-wq.github.io";
+const CDN="https://mir-s3-cdn-cf.behance.net/";
+const CATS=[["ai","AI video"],["motion","Motion graphics"],["edit","Video editing"],["film","Short films & TV"],["art","Art & photography"]];
+const LAB=Object.fromEntries(CATS);
+const $=s=>document.querySelector(s);
+let cat="ai", vertical=false, source=null, P=[], VY=[], removed=new Set();
+$("#year").value=new Date().getFullYear();
+
+$("#cats").innerHTML=CATS.map(([k,l],i)=>`<button type="button" data-c="${k}" class="${i?"":"on"}">${l}</button>`).join("");
+$("#cats").onclick=e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;[...$("#cats").children].forEach(x=>x.classList.toggle("on",x===b));render()};
+$("#orient").onclick=e=>{const b=e.target.closest("button");if(!b)return;vertical=b.dataset.v==="1";[...$("#orient").children].forEach(x=>x.classList.toggle("on",x===b));render()};
+
+const ytId=u=>{u=u.trim();if(!u)return null;if(/^[\w-]{11}$/.test(u))return u;const m=u.match(/(?:youtu\.be\/|v=|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/);return m?m[1]:null};
+const ids=()=>$("#yt").value.split(/\s+/).map(ytId).filter(Boolean);
+const beId=()=>($("#behance").value.match(/gallery\/(\d+)/)||[])[1];
+const imgFile=()=>{const u=$("#thumb").value.trim();const m=u.match(/behance\.net\/projects\/[^/]+\/([^/?#]+)/);return m?m[1]:null};
+
+function entry(){
+  const e={id:beId(),t:$("#title").value.trim(),c:cat,img:imgFile(),y:$("#year").value.trim(),vert:vertical};
+  const v=ids(); if(v.length)e.v=v; else e.imgs=[];
+  return e;
+}
+function problems(){
+  const p=[];
+  if(!beId())p.push("لينك بيهانس مش صح");
+  if(!$("#title").value.trim())p.push("اكتبي اسم البروجكت");
+  if(!imgFile())p.push("لينك الكفر لازم يكون صورة من بيهانس");
+  if(!ids().length&&cat!=="art")p.push("حطي لينك يوتيوب واحد على الأقل");
+  if(beId()&&P.some(x=>x.id===beId()))p.push("البروجكت ده موجود بالفعل على الموقع");
+  return p;
+}
+function render(){
+  const v=ids();
+  $("#vids").innerHTML=v.map(x=>`<span>${x}</span>`).join("");
+  const f=imgFile(); $("#pv-img").src=f?`${CDN}projects/404/${f}`:"data:,";
+  $("#pv-title").textContent=$("#title").value.trim()||"—";
+  $("#pv-meta").textContent=`${LAB[cat]} · ${vertical?"عمودي":"أفقي"} · ${v.length} فيديو`;
+  const pr=problems(), filled=$("#behance").value||$("#title").value||$("#thumb").value||$("#yt").value;
+  $("#code").textContent=pr.length?"":JSON.stringify(entry(),null,1);
+  $("#dl").disabled=!source||(filled?pr.length>0:!removed.size);
+  $("#status").className="status err"; $("#status").textContent=filled&&pr.length?pr.join(" · "):"";
+}
+document.querySelectorAll("input,textarea").forEach(el=>el.addEventListener("input",render));
+
+function matchBracket(s,a){let d=0,q=null;for(let k=a;k<s.length;k++){const c=s[k];
+  if(q){if(c==="\\"){k++;continue}if(c===q)q=null;continue}
+  if(c==='"'||c==="'"||c==="`"){q=c;continue}
+  if(c==="["||c==="{"||c==="(")d++;else if(c==="]"||c==="}"||c===")"){d--;if(!d)return k}}return -1}
+const span=(s,key)=>{const i=s.indexOf(key);if(i<0)return null;const a=s.indexOf("[",i);return [a,matchBracket(s,a)+1]};
+
+async function load(){
+  try{const r=await fetch(`https://api.github.com/repos/${REPO}/contents/index.html?ref=main`,{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json();
+    source=new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,"")),c=>c.charCodeAt(0)))}
+  catch(e){try{source=await (await fetch(`https://raw.githubusercontent.com/${REPO}/main/index.html?t=${Date.now()}`,{cache:"no-store"})).text()}catch(e2){}}
+  if(!source){$("#list").innerHTML='<div class="status err">مقدرتش أحمّل الموقع الحالي. جرّبي تاني.</div>';return}
+  try{const [a,b]=span(source,"const P=");P=JSON.parse(source.slice(a,b))}catch(e){P=[]}
+  try{const [a,b]=span(source,"VY=new Set(");VY=JSON.parse(source.slice(a,b))}catch(e){VY=[]}
+  drawList(); render();
+}
+function drawList(){
+  $("#list").innerHTML=P.map(p=>`<div class="item${removed.has(p.id)?" del":""}" data-id="${p.id}"><img src="${CDN}projects/404/${p.img}" alt="" loading="lazy"><div class="t"><b dir="auto">${p.t}</b><small>${LAB[p.c]||p.c} · ${p.y}</small></div><button type="button">${removed.has(p.id)?"رجّعيه":"امسحيه"}</button></div>`).join("")||'<div class="hint">مفيش بروجكتات.</div>';
+}
+$("#list").onclick=e=>{const b=e.target.closest("button");if(!b)return;const id=b.closest(".item").dataset.id;removed.has(id)?removed.delete(id):removed.add(id);drawList();render()};
+
+function build(){
+  let list=P.filter(p=>!removed.has(p.id)), vy=[...VY];
+  const filled=$("#behance").value||$("#title").value;
+  if(filled&&!problems().length){const e=entry();list=[e,...list];if(vertical&&e.v)e.v.forEach(v=>{if(!vy.includes(v))vy.push(v)})}
+  let s=source;
+  const [va,vb]=span(s,"VY=new Set("); s=s.slice(0,va)+JSON.stringify(vy)+s.slice(vb);
+  const [pa,pb]=span(s,"const P="); s=s.slice(0,pa)+JSON.stringify(list)+s.slice(pb);
+  return s;
+}
+$("#dl").onclick=()=>{
+  if(!source)return;
+  let out;try{out=build();const [a,b]=span(out,"const P=");JSON.parse(out.slice(a,b))}
+  catch(e){$("#status").className="status err";$("#status").textContent="فيه مشكلة في البيانات، راجعي الخانات.";return}
+  const url=URL.createObjectURL(new Blob([out],{type:"text/html"}));
+  const a=document.createElement("a");a.href=url;a.download="index.html";document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),2000);
+  $("#status").className="status ok";$("#status").textContent="الملف نزل. افتحي صفحة الرفع على GitHub واسحبيه جواها.";
+};
+load();
+</script>
+</body>
+</html>
